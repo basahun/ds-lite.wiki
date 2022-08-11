@@ -6,7 +6,7 @@ Obviously the best choice would be to provide a dual-stack connection to everyon
 DS-Lite users access IPv4 resources via a 4in6 tunnel, also known as CGN (Carrier Grade NAT) or AFTR (Address Family Transition Router).
 The customer has an IPv6 only connection to the provider.  The CPE ( aka modem, or router provided by the carrier ) assigns private IP4 addresses to the end-user and routes all IPv4 traffic to the carriers own AFTR server via a 4in6 tunnel.
 
-![DSLite](https://user-images.githubusercontent.com/1846364/184097375-cc0dfccb-7bfe-47df-a012-3881b2d820d3.svg)
+![DSLite](https://user-images.githubusercontent.com/1846364/184097658-5ffa6714-bb10-4623-9d60-4a8c222672d3.png)
 
 ## Problem
 
