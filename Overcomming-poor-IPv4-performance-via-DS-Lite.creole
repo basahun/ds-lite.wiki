@@ -1,4 +1,4 @@
-## Introduction
+Introduction
 
 Since available IPv4 addresses are running out, but the transition to IPv6 is not even nearly completed, internet provider have a big challange to transition every customer to the IPv6 space.
 
@@ -6,7 +6,7 @@ Obviously the best choice would be to provide a dual-stack connection to everyon
 DS-Lite users access IPv4 resources via a 4in6 tunnel, also known as CGN (Carrier Grade NAT) or AFTR (Address Family Transition Router).
 The customer has an IPv6 only connection to the provider.  The CPE ( aka modem, or router provided by the carrier ) assigns private IP4 addresses to the end-user and routes all IPv4 traffic to the carriers own AFTR server via a 4in6 tunnel.
 
-![4in6 schema](https://upload.wikimedia.org/wikipedia/commons/f/f6/DSLite.svg)
+![DSLite](https://user-images.githubusercontent.com/1846364/184097375-cc0dfccb-7bfe-47df-a012-3881b2d820d3.svg)
 
 ## Problem
 
