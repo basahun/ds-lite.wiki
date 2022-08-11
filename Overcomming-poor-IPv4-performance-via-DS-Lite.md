@@ -33,14 +33,14 @@ In order get the server acting as an AFTR I simply used the following steps
 assing a public IPv4 address to the server.
 assign 2 public IPv6 addresses to the server. ( One for the network interface **ens192 **and one for the tunnel **mytun**)
 
-`apt-get update`
-`apt-get install 6tunnel net-tools tcpdump`
+`apt-get update
+apt-get install 6tunnel net-tools tcpdump
 
-`ip -6 tunnel add mytun mode ipip6 local {IPV6 Address of the tunnel} remote {your wan IPv6} dev ens192`
-`ip -6 addr add {IPV6 Address of the tunnel} dev mytun`
-`ifconfig mytun 192.0.0.1/29`
-`iptables -A FORWARD -i ens192 -o mytun -m state --state RELATED,ESTABLISHED -j ACCEPT`
-`iptables -t nat -A POSTROUTING -s 192.0.0.0/29 -o ens192 -j SNAT --to-source {IPv4 Address of the server}`
+ip -6 tunnel add mytun mode ipip6 local {IPV6 Address of the tunnel} remote {your wan IPv6} dev ens192
+ip -6 addr add {IPV6 Address of the tunnel} dev mytun
+ifconfig mytun 192.0.0.1/29
+iptables -A FORWARD -i ens192 -o mytun -m state --state RELATED,ESTABLISHED -j ACCEPT
+iptables -t nat -A POSTROUTING -s 192.0.0.0/29 -o ens192 -j SNAT --to-source {IPv4 Address of the server}`
 
 
 
