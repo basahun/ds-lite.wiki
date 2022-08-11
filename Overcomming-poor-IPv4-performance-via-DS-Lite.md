@@ -1,4 +1,4 @@
-Introduction
+## Introduction
 
 Since available IPv4 addresses are running out, but the transition to IPv6 is not even nearly completed, internet provider have a big challange to transition every customer to the IPv6 space.
 
@@ -8,7 +8,7 @@ The customer has an IPv6 only connection to the provider.  The CPE ( aka modem, 
 
 ![4in6 schema](https://upload.wikimedia.org/wikipedia/commons/f/f6/DSLite.svg)
 
-Problem
+## Problem
 
 As more and more customers are transitioned to DS-Lite (they will get their IPv4 address removed), the more traffic needs to pass the providers CGN appliances. Personally I see this as a potencial bottleneck, but I doubt that any network provider will ever agree with me and will probably say, our solution is good and you should not expect any performance issues.
 
@@ -21,7 +21,7 @@ I was wondering whether it is only me, who is suffering with the DS-Lite solutio
 
 It became then my mission to look for alternatives and it took me like 3 months to get a working solution that fits the best to me.
 
-Workaround
+## Workaround
 
 Getting a virtual server with dual stack connectivity.
 I chose an a virtual server running Ubuntu Server 20.04 from IONOS.
