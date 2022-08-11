@@ -33,7 +33,7 @@ In order get the server acting as an AFTR I simply used the following steps
 assing a public IPv4 address to the server.
 assign 2 public IPv6 addresses to the server. ( One for the network interface **ens192 **and one for the tunnel **mytun**)
 
-`apt-get update
+apt-get update
 apt-get install 6tunnel net-tools tcpdump
 
 ip -6 tunnel add mytun mode ipip6 local {IPV6 Address of the tunnel} remote {your wan IPv6} dev ens192
